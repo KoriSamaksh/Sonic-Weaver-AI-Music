@@ -1,0 +1,11 @@
+/*
+  X-Content-Type-Options: nosniff
+
+/index.html
+  Cache-Control: no-store, no-cache, must-revalidate, proxy-revalidate
+
+/manifest.json
+  Cache-Control: no-store, no-cache, must-revalidate, proxy-revalidate
+
+/sw.js
+  Cache-Control: no-store, no-cache, must-revalidate, proxy-revalidate
